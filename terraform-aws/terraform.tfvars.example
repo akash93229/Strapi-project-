@@ -1,0 +1,4 @@
+# Copy this file to terraform.tfvars and edit values if needed
+public_key_path = "~/.ssh/id_rsa.pub"
+allowed_ssh_cidr = "0.0.0.0/0" # REPLACE with your-ip/32 for safety
+aws_region = "us-east-1"

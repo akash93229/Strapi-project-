@@ -1,0 +1,14 @@
+
+
+services:
+  strapi:
+    image: strapi/strapi:latest
+    ports:
+      - "80:1337"        # <-- change from 1337:1337 to 80:1337
+    environment:
+      - HOST=0.0.0.0
+    volumes:
+      - ./app:/srv/app
+    restart: always 
+
+

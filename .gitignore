@@ -1,0 +1,24 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# Local Strapi / Node
+node_modules/
+build/
+.cache/
+.env
+.env.*
+
+# Docker
+*.log
+/local-docker/app/
+
+# VSCode
+.vscode/
