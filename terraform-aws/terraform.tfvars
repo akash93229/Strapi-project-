@@ -1,0 +1,5 @@
+public_key_path = "~/.ssh/strapi.pub"
+allowed_ssh_cidr = "0.0.0.0/0"
+aws_region = "ap-south-1"
+ami = "ami-02b8269d5e85954ef"
+instance_type = "t2.medium" 

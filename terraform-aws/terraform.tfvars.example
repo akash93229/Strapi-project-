@@ -1,4 +1,6 @@
-# Copy this file to terraform.tfvars and edit values if needed
-public_key_path = "~/.ssh/id_rsa.pub"
-allowed_ssh_cidr = "0.0.0.0/0" # REPLACE with your-ip/32 for safety
-aws_region = "us-east-1"
+public_key_path = "../strapi.pub"
+allowed_ssh_cidr = "0.0.0.0/0"
+aws_region = "ap-south-1"
+ami = "ami-02b8269d5e85954ef"
+instance_type = "t2.medium"
+
